@@ -1,55 +1,86 @@
-# JohnCompany2
+# Company mods
 
-Eighteen mods for **Lethal Company v81**. Five are new. The other thirteen are popular mods: four still work as they
-are, and nine are fixed or updated for v81, including content mods with new monsters and items. All eighteen were
-play-tested together in v81 by an automated test that hosts a lobby and plays through every feature (single host; not
-yet tested with several players).
+Mods for **Lethal Company v81**: new ones, and popular ones fixed or updated for v81. Get a whole pack quickly, or pick
+mods one by one.
 
-## Download and install
+| | What you get | What you import |
+|---|---|---|
+| **[JohnPack](#johnpack)** | 15 mods: `/reload`, the mystery box, the bat, skills, the casino, upgrades, emotes | 1 zip |
+| **[JohnCompany2](#johncompany2)** | 18 mods: most of JohnPack (not `/reload`), plus the Demogorgon, Nightmare Freddy, the vending machine and more | 15 zips |
+| **[One by one](#one-by-one)** | only the mods you choose | 1 zip per mod |
 
-**[Download JohnCompany2 1.2.1](releases/JohnCompany2-1.2.1-for-friends.zip)** (28 MB), then follow `SETUP.txt` inside it. In short:
+Whichever you pick, everyone in the lobby needs the same mods and versions, apart from those marked "just you" or
+"host only" below.
+
+## JohnPack
+
+**[Download JohnPack 1.0.0](https://github.com/jacon-120/companymod/raw/main/releases/JohnPack-1.0.0-for-friends.zip)** (2 MB), then follow `SETUP.txt` inside it. In short:
+
+1. Unzip the download once. Leave the JohnPack zip inside it zipped.
+2. In [r2modman](https://thunderstore.io/c/lethal-company/p/ebkr/r2modman/), make a new Lethal Company profile.
+3. From the **Online** tab, install [the seven mods below](#from-the-online-tab).
+4. **Settings > Import local mod**: choose `CompanyMods-JohnPack-1.0.0.zip`.
+5. Click **Start modded**.
+
+## JohnCompany2
+
+**[Download JohnCompany2 1.2.1](https://github.com/jacon-120/companymod/raw/main/releases/JohnCompany2-1.2.1-for-friends.zip)** (28 MB), then follow `SETUP.txt` inside it. In short:
 
 1. Unzip the download once. Leave the 15 mod zips in its `mods` folder zipped.
-2. In [r2modman](https://thunderstore.io/c/lethal-company/p/ebkr/r2modman/), make a new Lethal Company profile.
-3. From the **Online** tab, install these (their dependencies come with them):
-
-   | Mod | By | Version |
-   |---|---|---|
-   | BepInExPack | BepInEx | 5.4.2305 |
-   | LethalLib | Evaisa | 1.2.0 |
-   | LethalCasino | mrgrm7 | 1.1.3 |
-   | Hold_Scan_Button | FutureSavior | 1.1.2 |
-   | TooManyEmotes | FlipMods | 2.3.17 |
-   | Lategame_Upgrades | malco | 3.14.3 |
-   | CoilHeadStare | TwinDimensionalProductions | 1.1.0 |
-
+2. In r2modman, make a new Lethal Company profile.
+3. From the **Online** tab, install [the seven mods below](#from-the-online-tab).
 4. **Settings > Import local mod**: add the 15 zips one at a time.
 5. Click **Start modded**.
 
-Everyone in the lobby needs the same mods and versions.
+## From the Online tab
 
-## What's in it
+Both packs need these. They're other people's mods, so they come from Thunderstore instead of this page. Their own
+dependencies install with them.
 
-| Mod | What it does | Who needs it |
-|---|---|---|
-| **WipeRestart** | After the whole crew dies, the host types `/restart` in chat for a fresh run from day 1 (or turn on auto-restart with a countdown and `/cancel`). | host only |
-| **ChatTimestamps** | Every chat line gets the in-game time, e.g. `[2:41 PM]`. | just you |
-| **QuotaPace** | The ship's DEADLINE screen also shows what's still needed for quota and the pace per day, counting scrap already on the ship. | just you |
-| **Hold Scan Button** | Hold right-click to keep scanning. FutureSavior's original, which still works on v81. | just you |
-| **VileVendingMachineUpdated** | A vending machine beside a facility door: trade it scrap for a Company Cola... or get crushed into one. MeatBallDemon's Vile Vending Machine, fixed for v81. | everyone |
-| **HackPadUpdated** | A store item that opens/closes big doors and switches off turrets from up close. willis81808's HackPad, fixed for v81. | everyone |
-| **LaserControlFixed** | Laser pointers switch off turrets, steer and fire them, and set off landmines; buy one in the store. Anubis' Laser Control with its multiplayer bugs and log spam fixed. | everyone |
-| **ExplosivePresentsUpdated** | Presents have a 1 in 10 chance to blow up like a landmine when opened. Hypick's Explosive Presents, fixed for v81. | everyone |
-| **KindTeleportersUpdated** | Teleporters no longer make you drop the item in your hands, only the rest. stormytuna's Kind Teleporters, rebuilt for v81. | everyone |
-| **StrangerThingsUpdated** | The Demogorgon hunts you inside the facility; flickering lights mean it's near. Scoliosis' Stranger Things mod, fixed for v81. | everyone |
-| **NightmareFreddyUpdated** | Freddles run for your ship: watch them, burn them with a flashlight, or Nightmare Freddy comes. TheWeavers' Nightmare Freddy, fixed for v81. | everyone |
-| **TooManyEmotes** | Over 300 emotes and an emote wheel (FlipMods' original, works on v81). | everyone |
-| **Lategame Upgrades** | Ship and player upgrades you buy in the terminal. malco's original, works on v81; its settings come from the host (with the included CSyncFix). | everyone |
-| **LethalCasino** + **LethalCasinoFix** | A casino at the Company: slots, roulette, blackjack, the wheel. mrgrm7's original plus our small fix for v81 (main-menu error, roulette bet display). | everyone |
-| **CoilHeadStare** | Coil-heads slowly turn their head to look at you. The original, works on v81. | everyone |
-| **LethalProgressionUpdated** | Earn XP and levels, spend skill points on stamina, health regen, battery, an extra hand slot, loot value and oxygen (pause menu > Skills). Stoneman's LethalProgression, fixed for v81. | everyone |
-| **MysteryBox** | A mystery box in the ship: pay 80 credits, it spins and hands you a random item. Sometimes it laughs and vanishes for the round (you get your credits back). | everyone |
-| **HomeRunBat** | A baseball bat in the store (75): long wind-up, lightning-fast swing that knocks monsters back and launches crewmates. | everyone |
+| Mod | By | Version | What it does |
+|---|---|---|---|
+| BepInExPack | BepInEx | 5.4.2305 | Loads the mods. Always needed. |
+| LethalLib | Evaisa | 1.2.0 | Library for mods that add items or monsters. |
+| LethalCasino | mrgrm7 | 1.1.3 | A casino at the Company: slots, roulette, blackjack, the wheel. Needs LethalCasinoFix on v81. |
+| Lategame_Upgrades | malco | 3.14.3 | Ship and player upgrades you buy in the terminal. Use it with CSyncFix. |
+| TooManyEmotes | FlipMods | 2.3.17 | Over 300 emotes and an emote wheel. |
+| CoilHeadStare | TwinDimensionalProductions | 1.1.0 | Coil-heads slowly turn their head to look at you. |
+| Hold_Scan_Button | FutureSavior | 1.1.2 | Hold right-click to keep scanning. Just for you. |
+
+## One by one
+
+1. In r2modman, make or pick a Lethal Company profile. Install **BepInExPack** 5.4.2305 from the **Online** tab.
+2. Find your mod below. If "Also needs" names something, install that from the **Online** tab too, in the version
+   [listed above](#from-the-online-tab).
+3. Download the mod's zip and don't unzip it.
+4. **Settings > Import local mod**: choose the zip. Repeat for each mod, then click **Start modded**.
+
+**Don't import a mod you already have from a pack**, or it will be in the profile twice. The last two columns show what
+each pack already has. So you can add ChatTimestamps to JohnPack, or ReloadLastSave to JohnCompany2.
+
+| Mod | Zip | What it does | Who needs it | Also needs | In JohnPack | In JohnCompany2 |
+|---|---|---|---|---|---|---|
+| **ReloadLastSave** 1.0.0 | [download](https://github.com/jacon-120/companymod/raw/main/mods/CompanyMods-ReloadLastSave-1.0.0.zip) | Bad day? The host types `/reload` in chat and the whole lobby goes back to the last save, from before you landed. Nobody quits or rejoins. Works on a moon, in orbit, after a wipe and after being fired. | everyone |  | yes | new, not in it |
+| **WipeRestart** 1.0.0 | [download](https://github.com/jacon-120/companymod/raw/main/mods/CompanyMods-WipeRestart-1.0.0.zip) | After the whole crew dies, the host types `/restart` in chat for a fresh run from day 1 (or turn on auto-restart with a countdown and `/cancel`). | host only |  | yes | yes |
+| **MysteryBox** 1.0.0 | [download](https://github.com/jacon-120/companymod/raw/main/mods/CompanyMods-MysteryBox-1.0.0.zip) | A mystery box in the ship: pay 80 credits, it spins and hands you a random item. Sometimes it laughs and vanishes for the round (you get your credits back). | everyone | LethalLib | yes | yes |
+| **HomeRunBat** 1.0.0 | [download](https://github.com/jacon-120/companymod/raw/main/mods/CompanyMods-HomeRunBat-1.0.0.zip) | A baseball bat in the store (75): long wind-up, lightning-fast swing that knocks monsters back and launches crewmates. | everyone | LethalLib | yes | yes |
+| **QuotaPace** 1.0.0 | [download](https://github.com/jacon-120/companymod/raw/main/mods/CompanyMods-QuotaPace-1.0.0.zip) | The ship's DEADLINE screen also shows what's still needed for quota and the pace per day, counting scrap already on the ship. | just you |  | yes | yes |
+| **ChatTimestamps** 1.0.0 | [download](https://github.com/jacon-120/companymod/raw/main/mods/CompanyMods-ChatTimestamps-1.0.0.zip) | Every chat line gets the in-game time, e.g. `[2:41 PM]`. | just you |  |  | yes |
+| **LethalProgressionUpdated** 1.4.0 | [download](https://github.com/jacon-120/companymod/raw/main/mods/CompanyMods-LethalProgressionUpdated-1.4.0.zip) | Earn XP and levels, spend skill points on stamina, health regen, battery, an extra hand slot, loot value and oxygen (pause menu > Skills). Stoneman's LethalProgression, fixed for v81. | everyone |  | yes | yes |
+| **HackPadUpdated** 1.2.0 | [download](https://github.com/jacon-120/companymod/raw/main/mods/CompanyMods-HackPadUpdated-1.2.0.zip) | A store item that opens/closes big doors and switches off turrets from up close. willis81808's HackPad, fixed for v81. | everyone | LethalLib | yes | yes |
+| **KindTeleportersUpdated** 1.1.0 | [download](https://github.com/jacon-120/companymod/raw/main/mods/CompanyMods-KindTeleportersUpdated-1.1.0.zip) | Teleporters no longer make you drop the item in your hands, only the rest. stormytuna's Kind Teleporters, rebuilt for v81. | everyone | LethalLib | yes | yes |
+| **LaserControlFixed** 0.2.0 | [download](https://github.com/jacon-120/companymod/raw/main/mods/CompanyMods-LaserControlFixed-0.2.0.zip) | Laser pointers switch off turrets, steer and fire them, and set off landmines; buy one in the store. Anubis' Laser Control with its multiplayer bugs and log spam fixed. | everyone | LethalLib |  | yes |
+| **ExplosivePresentsUpdated** 1.2.0 | [download](https://github.com/jacon-120/companymod/raw/main/mods/CompanyMods-ExplosivePresentsUpdated-1.2.0.zip) | Presents have a 1 in 10 chance to blow up like a landmine when opened. Hypick's Explosive Presents, fixed for v81. | everyone | LethalLib |  | yes |
+| **VileVendingMachineUpdated** 1.2.0 | [download](https://github.com/jacon-120/companymod/raw/main/mods/CompanyMods-VileVendingMachineUpdated-1.2.0.zip) | A vending machine beside a facility door: trade it scrap for a Company Cola... or get crushed into one. MeatBallDemon's Vile Vending Machine, fixed for v81. | everyone | LethalLib |  | yes |
+| **StrangerThingsUpdated** 0.1.0 | [download](https://github.com/jacon-120/companymod/raw/main/mods/CompanyMods-StrangerThingsUpdated-0.1.0.zip) | The Demogorgon hunts you inside the facility; flickering lights mean it's near. Scoliosis' Stranger Things mod, fixed for v81. | everyone | LethalLib |  | yes |
+| **NightmareFreddyUpdated** 1.2.0 | [download](https://github.com/jacon-120/companymod/raw/main/mods/CompanyMods-NightmareFreddyUpdated-1.2.0.zip) | Freddles run for your ship: watch them, burn them with a flashlight, or Nightmare Freddy comes. TheWeavers' Nightmare Freddy, fixed for v81. | everyone | LethalLib |  | yes |
+| **LethalCasinoFix** 1.0.0 | [download](https://github.com/jacon-120/companymod/raw/main/mods/CompanyMods-LethalCasinoFix-1.0.0.zip) | Makes mrgrm7's LethalCasino work on v81 (main-menu error, roulette bet display). | everyone | LethalCasino | yes | yes |
+| **CSyncFix** 1.0.0 | [download](https://github.com/jacon-120/companymod/raw/main/mods/CompanyMods-CSyncFix-1.0.0.zip) | Lets the host's Lategame Upgrades settings reach everyone. Without it, each player on v81 uses their own. | everyone | Lategame_Upgrades | yes | yes |
+
+## How it was tested
+
+An automated test hosts a lobby in v81 and plays through every feature. Each pack was tested as a whole. It was always a
+single host, so nothing here has been tested with several real players yet. Not every mix of single mods was tested.
 
 ## The updated mods
 
@@ -61,10 +92,13 @@ lists what was broken, what changed, and credits the author. Their licences (MIT
 packages. The Demogorgon (Stranger Things) and Nightmare Freddy (Five Nights at Freddy's) are fan mods, not affiliated
 with those series.
 
-The pack also includes **CSyncFix**, a small patch for CSync, the library Lategame Upgrades uses to send the host's
-settings to everyone. On v81 CSync doesn't work without it, and each player would use their own settings.
-
 ## Changes
+
+**JohnPack**
+
+- **1.0.0**: first version. Ten mods in one zip, with the new ReloadLastSave (`/reload`).
+
+**JohnCompany2**
 
 - **1.2.1**: added CSyncFix, so the host's Lategame Upgrades settings reach everyone.
 - **1.2.0**: added TooManyEmotes, Lategame Upgrades, LethalCasino (with LethalCasinoFix), CoilHeadStare,
