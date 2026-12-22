@@ -8,6 +8,7 @@ mods one by one.
 | **[JohnPack](#johnpack)** | 15 mods: `/reload`, the mystery box, the bat, skills, the casino, upgrades, emotes | 1 zip |
 | **[JohnCompany2](#johncompany2)** | 18 mods: most of JohnPack (not `/reload`), plus the Demogorgon, Nightmare Freddy, the vending machine and more | 15 zips |
 | **[One by one](#one-by-one)** | only the mods you choose | 1 zip per mod |
+| **[CrewComms](#crewcomms)** | talk to [LethalBots](https://thunderstore.io/c/lethal-company/p/TRizzle/LethalBots/) bots by name, by voice or chat | 1 zip, plus LethalBots |
 
 Whichever you pick, everyone in the lobby needs the same mods and versions, apart from those marked "just you" or
 "host only" below.
@@ -77,10 +78,38 @@ each pack already has. So you can add ChatTimestamps to JohnPack, or ReloadLastS
 | **LethalCasinoFix** 1.0.0 | [download](https://github.com/jacon-120/companymod/raw/main/mods/CompanyMods-LethalCasinoFix-1.0.0.zip) | Makes mrgrm7's LethalCasino work on v81 (main-menu error, roulette bet display). | everyone | LethalCasino | yes | yes |
 | **CSyncFix** 1.0.0 | [download](https://github.com/jacon-120/companymod/raw/main/mods/CompanyMods-CSyncFix-1.0.0.zip) | Lets the host's Lategame Upgrades settings reach everyone. Without it, each player on v81 uses their own. | everyone | Lategame_Upgrades | yes | yes |
 
+## CrewComms
+
+Talk to your [LethalBots](https://thunderstore.io/c/lethal-company/p/TRizzle/LethalBots/) bots like crewmates. Say a
+bot's name and an order, out loud or in chat: "Biscuit, follow me", "pick that up", "take your loot to the ship", "go
+explore", "don't go in there", "kill that", "watch that coil-head". About 140 orders. A bot left at the ship's terminal
+becomes a Dispatcher who warns you about monsters over the walkie. Bots answer in chat and with LethalBots' own voice
+lines.
+
+**[Download CrewComms 1.0.0](https://github.com/jacon-120/companymod/raw/main/mods/CompanyMods-CrewComms-1.0.0.zip)**
+(250 KB). Everyone in the lobby needs it.
+
+**Install it on a PC**
+
+1. In [r2modman](https://thunderstore.io/c/lethal-company/p/ebkr/r2modman/), make a new Lethal Company profile.
+2. From the **Online** tab, install **LethalBots** by TRizzle (13.1.1). It brings everything else CrewComms needs:
+   SpeechRecognitionAPI, CSync, InputUtils, LethalLib, BepInExPack and its NavMesh mods.
+3. Download the CrewComms zip above and don't unzip it.
+4. **Settings > Import local mod**: choose `CompanyMods-CrewComms-1.0.0.zip`.
+5. Click **Start modded**. In a game with bots, say "Biscuit?" into your microphone (it must be on in the game's
+   settings). A bot answers in chat.
+
+Don't also install LethalBotsCommands or LC_VEGA: they listen for voice commands too. Speech recognition runs offline,
+on your own PC. The cheat sheet of all the orders is `cheatsheet.html` in the mod's folder (r2modman:
+**Settings > Browse profile folder**, then the CrewComms folder in `BepInEx/plugins`); open it in a browser. CrewComms
+has been tested with LethalBots on its own, not yet with the packs above.
+
 ## How it was tested
 
 An automated test hosts a lobby in v81 and plays through every feature. Each pack was tested as a whole. It was always a
 single host, so nothing here has been tested with several real players yet. Not every mix of single mods was tested.
+CrewComms was tested the same way with two bots, and every phrase on its cheat sheet was checked against its speech
+matcher; it hasn't been tried with real voices yet.
 
 ## The updated mods
 
@@ -93,6 +122,10 @@ packages. The Demogorgon (Stranger Things) and Nightmare Freddy (Five Nights at 
 with those series.
 
 ## Changes
+
+**CrewComms**
+
+- **1.0.0**: first version.
 
 **JohnPack**
 
