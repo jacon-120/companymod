@@ -87,7 +87,7 @@ becomes a Dispatcher who warns you about monsters over the walkie. Bots answer i
 lines.
 
 **[Download CrewComms 1.0.0](https://github.com/jacon-120/companymod/raw/main/mods/CompanyMods-CrewComms-1.0.0.zip)**
-(250 KB). Everyone in the lobby needs it.
+(110 KB). Everyone in the lobby needs it.
 
 **Install it on a PC**
 
