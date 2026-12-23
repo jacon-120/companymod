@@ -8,7 +8,7 @@ mods one by one.
 | **[JohnPack](#johnpack)** | 15 mods: `/reload`, the mystery box, the bat, skills, the casino, upgrades, emotes | 1 zip |
 | **[JohnCompany2](#johncompany2)** | 18 mods: most of JohnPack (not `/reload`), plus the Demogorgon, Nightmare Freddy, the vending machine and more | 15 zips |
 | **[One by one](#one-by-one)** | only the mods you choose | 1 zip per mod |
-| **[CrewComms](#crewcomms)** | talk to [LethalBots](https://thunderstore.io/c/lethal-company/p/TRizzle/LethalBots/) bots by name, by voice or chat | 1 zip, plus LethalBots |
+| **[CrewComms](#crewcomms)** | talk to [LethalBots](https://thunderstore.io/c/lethal-company/p/TRizzle/LethalBots/) bots in your own words, by voice or chat | 1 zip, plus LethalBots |
 
 Whichever you pick, everyone in the lobby needs the same mods and versions, apart from those marked "just you" or
 "host only" below.
@@ -81,13 +81,17 @@ each pack already has. So you can add ChatTimestamps to JohnPack, or ReloadLastS
 ## CrewComms
 
 Talk to your [LethalBots](https://thunderstore.io/c/lethal-company/p/TRizzle/LethalBots/) bots like crewmates. Say a
-bot's name and an order, out loud or in chat: "Biscuit, follow me", "pick that up", "take your loot to the ship", "go
-explore", "don't go in there", "kill that", "watch that coil-head". About 140 orders. A bot left at the ship's terminal
-becomes a Dispatcher who warns you about monsters over the walkie. Bots answer in chat and with LethalBots' own voice
-lines.
+bot's name and what you want, out loud or in chat, in your own words: "Biscuit, follow me", "hey Biscuit, could you drop
+that off at the ship", "everyone except Pickles, wait here", "don't go in there", "kill that", "watch that coil-head".
+About 140 orders. A bot left at the ship's terminal becomes a Dispatcher who warns you about monsters over the walkie.
+Bots answer in chat and with LethalBots' own voice lines.
 
-**[Download CrewComms 1.0.0](https://github.com/jacon-120/companymod/raw/main/mods/CompanyMods-CrewComms-1.0.0.zip)**
-(110 KB). Everyone in the lobby needs it.
+**[Download CrewComms 1.0.1](https://github.com/jacon-120/companymod/raw/main/mods/CompanyMods-CrewComms-1.0.1.zip)**
+(3.1 MB). Everyone in the lobby needs it, in the same version: 1.0.0 and 1.0.1 don't take each other's orders.
+
+**Never played with bots?** Start with the **[cheat sheet](CrewComms-cheat-sheet.md)**: a first day to play along with, what
+the bots' answers mean, what to try when nobody listens, and every order. In the game, a crew manual lies on the desk in
+the ship, next to the game's own clipboard.
 
 **Install it on a PC**
 
@@ -95,21 +99,25 @@ lines.
 2. From the **Online** tab, install **LethalBots** by TRizzle (13.1.1). It brings everything else CrewComms needs:
    SpeechRecognitionAPI, CSync, InputUtils, LethalLib, BepInExPack and its NavMesh mods.
 3. Download the CrewComms zip above and don't unzip it.
-4. **Settings > Import local mod**: choose `CompanyMods-CrewComms-1.0.0.zip`.
+4. **Settings > Import local mod**: choose `CompanyMods-CrewComms-1.0.1.zip`.
 5. Click **Start modded**. In a game with bots, say "Biscuit?" into your microphone (it must be on in the game's
    settings). A bot answers in chat.
 
+**Coming from 1.0.0?** Do steps 3 to 5 in the profile you have. Afterwards the mod list should show 1.0.1. Your settings
+stay.
+
 Don't also install LethalBotsCommands or LC_VEGA: they listen for voice commands too. Speech recognition runs offline,
-on your own PC. The cheat sheet of all the orders is `cheatsheet.html` in the mod's folder (r2modman:
-**Settings > Browse profile folder**, then the CrewComms folder in `BepInEx/plugins`); open it in a browser. CrewComms
+on your own PC. The cheat sheet is also in the mod's folder, as a page with a search box: `cheatsheet.html` (r2modman:
+**Settings > Browse profile folder**, then the CrewComms folder in `BepInEx/plugins`). Open it in a browser. CrewComms
 has been tested with LethalBots on its own, not yet with the packs above.
 
 ## How it was tested
 
 An automated test hosts a lobby in v81 and plays through every feature. Each pack was tested as a whole. It was always a
 single host, so nothing here has been tested with several real players yet. Not every mix of single mods was tested.
-CrewComms was tested the same way with two bots, and every phrase on its cheat sheet was checked against its speech
-matcher; it hasn't been tried with real voices yet.
+CrewComms was tested the same way with three bots: every order was given in the game at least once and its result
+checked, and every phrase on its cheat sheet and in its manual was checked too. One person has played 1.0.0 with a real
+voice. 1.0.1 fixes what that turned up, and has only been played by the test so far.
 
 ## The updated mods
 
@@ -125,6 +133,9 @@ with those series.
 
 **CrewComms**
 
+- **1.0.1**: talk in your own words, "don't ...", "everyone except ...", bots that lie low near eyeless dogs, orders after
+  5 PM, a crew manual in the ship, a new cheat sheet, and fixes for the terminal, the teleporter and walkie-talkies. The
+  full list is in the zip's changelog. Everyone has to update.
 - **1.0.0**: first version.
 
 **JohnPack**
