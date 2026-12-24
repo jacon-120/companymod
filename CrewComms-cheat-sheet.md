@@ -25,6 +25,7 @@ Out loud, or typed in the chat. You don't have to learn anything by heart. Every
 | **Pickles, get the delivery** | Waits for your walkie-talkies and brings them into the ship. |
 | **Biscuit, wait here** | Stays on that spot while you look around. |
 | **Biscuit, follow me** | Comes along with you, into the building too. |
+| **Pickles, meet me at the main entrance** | Walks there and waits. When you go in, it goes in with you. |
 
 **In the building.** Look at a thing and call it "that".
 
@@ -32,7 +33,7 @@ Out loud, or typed in the chat. You don't have to learn anything by heart. Every
 |---|---|
 | **Biscuit, pick that up** | Takes what you're looking at. |
 | **Biscuit, take your loot to the ship** | Drops it there and comes back to you. |
-| **Pickles, go explore** | Searches alone and brings what it finds to the ship. |
+| **Pickles, go explore** | Searches alone and brings what it finds to the ship. Then it goes back in, until nothing is left. |
 | **Biscuit, lead me to the entrance** | Walks ahead of you, and waits when you fall behind. |
 
 **Something moves.** Bots run from danger by themselves, but you may see it first.
@@ -60,9 +61,15 @@ Out loud, or typed in the chat. You don't have to learn anything by heart. Every
 **Without being told, they**
 
 - look for loot when they have nothing else to do
+- take the most valuable piece first, and swap a cheap one for it when their hands are full
+- go back to their job, or come to you, when they have done what you asked
+- tell you about mines, turrets and monsters that you may not have seen
+- walk around mines, and wait until a turret looks away
 - run from danger, or hit back if they have a shovel
 - stop and keep silent near an eyeless dog
+- stand still while a nutcracker looks around
 - sit down at the terminal when it's free
+- switch off a turret that shoots at you, from the terminal
 - go to the ship at about 5:20 PM
 - sell at the Company, as much as the quota needs
 - go on with the day when you die
@@ -89,7 +96,11 @@ Bots answer out loud, and in the chat with the exact words.
 | **You mean "wait here"? Say yes.** | It isn't sure. | Say "yes" or "no". |
 | **Start the ship? Say yes.** | It asks first, because you can't take it back. | Say "yes", or say nothing. |
 | **I need a shovel.** | It can't do it, and says why. | Help it: "Biscuit, go get a shovel." |
+| **As soon as we've landed.** | You told it to get something, and the ship isn't down yet. Bots can't walk before that. | Nothing. It does it by itself. |
+| **That's all the loot I can find. Coming back to you.** | It has looked everywhere it can get to. | Nothing. It stays with you now. |
+| **Mine, 6 metres, to your left.** | It saw something dangerous, and tells you without being asked. This one is only in the chat. | Look there, and walk around it. |
 | **Biscuit is too far away** | It can't hear you. This one is a tip on your screen. | Go closer, or use walkie-talkies. |
+| **Biscuit stays at the terminal** | You told everyone, and the Dispatcher keeps its place. A tip on your screen, only the first time. | Say its name if you mean it too. |
 | Nothing at all | Nobody knew you meant them, or the microphone didn't get it. | See "Nobody listens?". |
 
 ## Nobody listens?
@@ -113,7 +124,7 @@ Bots answer out loud, and in the chat with the exact words.
 3. You: **I'm watching**. Look at the coil-head again, and say it. Biscuit walks past you. It can't watch while it walks, so keep looking.
 4. Biscuit: **I'm watching**. Now it's your turn to walk. Go on like this until everyone is out.
 
-## All 139 orders
+## All 140 orders
 
 Put a name in front of each one. The first ones of each group are the ones to start with.
 
@@ -123,9 +134,9 @@ Put a name in front of each one. The first ones of each group are the ones to st
 |---|---|
 | **Follow me** | Follows you until told otherwise. |
 | **Wait here** | Holds its spot. Still runs from danger, then comes back to it. |
-| **Come here** | Comes once, then waits. |
-| **Go there** | Where you're looking. Then waits there. |
-| **Meet me at main** | Or fire exit, ship. Goes there and waits. |
+| **Come here** | Comes to you, and stays with you. |
+| **Go there** | Where you're looking. Then it goes on with its job, or with you when you walk on. |
+| **Meet me at main** | Or fire exit, ship. Waits for you there, and goes with you when you come, in or out. |
 | **Stay close** | Follows about 2 metres behind. |
 | Give me space | Follows about 6 metres behind. |
 | You first | Walks in front of you. |
@@ -137,8 +148,8 @@ Put a name in front of each one. The first ones of each group are the ones to st
 | Go upstairs | One floor up. In a mineshaft: the elevator. |
 | Go downstairs | One floor down. In a mineshaft: the elevator. |
 | Take the elevator | Mineshaft only. |
-| Go inside | Nearest entrance. |
-| Go outside | Nearest exit. |
+| Go inside | Nearest entrance. If you don't come, it looks for loot there. |
+| Go outside | Nearest exit. Then it's with you, or waits for you there. |
 | Group up | Everyone comes to you, then follows you. |
 | Spread out | They follow you farther apart: 5, 7 and 9 metres behind you. |
 
@@ -158,13 +169,14 @@ Put a name in front of each one. The first ones of each group are the ones to st
 | Say | What happens |
 |---|---|
 | **Pick that up** | What you're looking at, or an item's name. A pile: as much as it can carry. Says why if it can't. |
-| **Take your loot to the ship** | Then it comes back. A whole pile takes it a few trips. |
+| **Take your loot to the ship** | Then it comes back, or goes on with its job. A whole pile takes it a few trips. |
 | **Leave it at the entrance** | Or fire exit. Makes a pile there. |
 | **Grab everything here** | What lies near, as much as it can carry. Nothing there: it looks around the room. "... and take it to the ship": all of it, in as many trips as it takes. |
 | **Give me your shovel** | Drops it at your feet. "Bring me that": gets what you look at first. Or takes it to the bot you name: "give your shovel to Pickles". |
 | Leave that | Nobody picks it up until you say "pick that up". |
-| Haul loot | Keeps moving the pile. Entrance to ship, until told to stop. |
-| Only the good stuff | Skips scrap under 40, until "take the cheap stuff too". The number is a setting. |
+| Haul loot | Brings all the loot to the ship. What lies at the doors first, then it goes in for more, until nothing is left. |
+| Only the good stuff | Skips the cheap stuff, until "take the cheap stuff too". What counts as cheap depends on the moon. Or say it: "nothing under sixty". |
+| Valuable stuff first | Leaves nothing out. Bots go for the best piece in sight anyway. With this, one that saw something valuable goes a long way back for it. |
 | Hold this | Takes the last thing you dropped. |
 | Drop it | Drops what's in its hands, or the item you name. |
 | Drop everything | Drops its whole inventory, or all but the item you name. "Bring me your loot": at your feet. |
@@ -190,18 +202,18 @@ Put a name in front of each one. The first ones of each group are the ones to st
 
 | Say | What happens |
 |---|---|
-| **Go explore** | Searches and collects. |
+| **Go explore** | Searches and collects, until nothing is left. |
 | **Explore downstairs** | Or upstairs. Stays on that floor. |
 | **Split up** | Each bot takes its own area. |
 | **Don't go far** | Searches within 20 metres of you. |
-| **Come back** | Returns to you. |
+| **Come back** | Returns to you, and stays with you. |
 | Explore that way | Where you're looking. Stays in that direction. |
 | Check that room | Looks, reports, comes back. |
 | Just scout | Reports, picks nothing up. "Don't touch anything" is a rule, whatever it's doing. |
-| Find the fire exit | Or apparatus, elevator. Goes there and says where it is. |
+| Find the fire exit | Or apparatus, elevator. Goes there and says where it is. Then it goes on with its job, or comes back to you if you don't come. |
 | Find Pickles | Goes to that bot or player and reports. |
 | Remember this spot | One saved spot for the whole crew. |
-| Go to the spot | Goes there and waits. |
+| Go to the spot | Goes there and waits for you. |
 | How much is searched? | A rough share of the building. |
 
 ### Keep out of there
@@ -212,7 +224,7 @@ These count until you lift them, or until the ship takes off.
 |---|---|
 | **Don't go in there** | Blocks it for that bot. Say "everyone" first to block it for all of them. |
 | **It's safe now** | Unblocks it. |
-| **Watch out, mine** | Or turret, bridge, water. Every bot avoids it. |
+| **Watch out, mine** | Or turret, bridge, water. Bots see mines and turrets by themselves and tell you. Say it when they can't. |
 | Watch out, dog | Or any monster. Near a dog they go still and silent. Others: for a minute they run sooner. |
 | Don't go past here | Your spot becomes the edge. |
 | Stay inside | Doesn't leave the building until you ask for something out there, or the ship is about to go. Loot goes on a pile at main. |
@@ -284,7 +296,7 @@ Said to the one at the terminal: "Dispatcher, ..."
 | **Kill the turret** | Or mines, spike traps. Off for a few seconds. |
 | **Buy two shovels** | Any tool in the store, up to ten. Buys at once, and says the price. It comes after you land. |
 | **Go to Vow** | Any moon, in orbit. |
-| **Start the ship** | Lands, or leaves. Asks for a yes, then waits for nobody. Only the host can order it. |
+| **Start the ship** | Lands, or leaves. Asks for a yes, then waits for nobody. Only the host can order it. No name needed when no other player is near. |
 | What time is it? | Time, and hours until the ship leaves. |
 | Where's the loot? | Nearest scrap. With distance and direction. |
 | How much is left? | Pieces and value still out there. |

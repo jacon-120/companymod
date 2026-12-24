@@ -84,10 +84,12 @@ Talk to your [LethalBots](https://thunderstore.io/c/lethal-company/p/TRizzle/Let
 bot's name and what you want, out loud or in chat, in your own words: "Biscuit, follow me", "hey Biscuit, could you drop
 that off at the ship", "everyone except Pickles, wait here", "don't go in there", "kill that", "watch that coil-head".
 About 140 orders. A bot left at the ship's terminal becomes a Dispatcher who warns you about monsters over the walkie.
-Bots answer in chat and with LethalBots' own voice lines.
+Bots see mines, turrets and monsters by themselves, keep out of their way and tell you ("Mine, 6 metres, to your left.").
+They go on by themselves when a job is done, and take the valuable loot first. They answer in chat and with LethalBots'
+own voice lines.
 
-**[Download CrewComms 1.0.1](https://github.com/jacon-120/companymod/raw/main/mods/CompanyMods-CrewComms-1.0.1.zip)**
-(3.1 MB). Everyone in the lobby needs it, in the same version: 1.0.0 and 1.0.1 don't take each other's orders.
+**[Download CrewComms 1.2.0](https://github.com/jacon-120/companymod/raw/main/mods/CompanyMods-CrewComms-1.2.0.zip)**
+(3.3 MB). Everyone in the lobby needs the same version: 1.2.0 doesn't work together with older ones.
 
 **Never played with bots?** Start with the **[cheat sheet](CrewComms-cheat-sheet.md)**: a first day to play along with, what
 the bots' answers mean, what to try when nobody listens, and every order. In the game, a crew manual lies on the desk in
@@ -99,12 +101,12 @@ the ship, next to the game's own clipboard.
 2. From the **Online** tab, install **LethalBots** by TRizzle (13.1.1). It brings everything else CrewComms needs:
    SpeechRecognitionAPI, CSync, InputUtils, LethalLib, BepInExPack and its NavMesh mods.
 3. Download the CrewComms zip above and don't unzip it.
-4. **Settings > Import local mod**: choose `CompanyMods-CrewComms-1.0.1.zip`.
+4. **Settings > Import local mod**: choose `CompanyMods-CrewComms-1.2.0.zip`.
 5. Click **Start modded**. In a game with bots, say "Biscuit?" into your microphone (it must be on in the game's
    settings). A bot answers in chat.
 
-**Coming from 1.0.0?** Do steps 3 to 5 in the profile you have. Afterwards the mod list should show 1.0.1. Your settings
-stay.
+**Coming from an older version?** Do steps 3 to 5 in the profile you have. Afterwards the mod list should show 1.2.0. Your
+settings stay. Everyone you play with has to do the same.
 
 Don't also install LethalBotsCommands or LC_VEGA: they listen for voice commands too. Speech recognition runs offline,
 on your own PC. The cheat sheet is also in the mod's folder, as a page with a search box: `cheatsheet.html` (r2modman:
@@ -116,8 +118,11 @@ has been tested with LethalBots on its own, not yet with the packs above.
 An automated test hosts a lobby in v81 and plays through every feature. Each pack was tested as a whole. It was always a
 single host, so nothing here has been tested with several real players yet. Not every mix of single mods was tested.
 CrewComms was tested the same way with three bots: every order was given in the game at least once and its result
-checked, and every phrase on its cheat sheet and in its manual was checked too. One person has played 1.0.0 with a real
-voice. 1.0.1 fixes what that turned up, and has only been played by the test so far.
+checked, and every phrase on its cheat sheet and in its manual was checked too. For 1.1.0, two bots looked for loot among
+28 mines, 8 turrets and 6 spike traps, twice on the same course: with LethalBots alone they would have died 23 times in
+two and a half minutes (10 to 22 times in the three rounds before); with CrewComms they weren't hit once. One person has
+played 1.0.0, 1.0.1 and 1.1.0 with a real voice. 1.1.1, 1.1.2 and 1.2.0 were made from what went wrong in the last of those
+games. So far only the test has played them, and the test's voices come from a computer.
 
 ## The updated mods
 
@@ -133,6 +138,33 @@ with those series.
 
 **CrewComms**
 
+- **1.2.0**: bots go on by themselves when a job is done. Told "haul loot" or "go explore", they bring load after load until
+  nothing is left, and no longer stay on the ship in between. "Meet me at the main entrance" means that the bot waits there and
+  goes in with you. After an errand it goes back to its job, or to you. "Haul loot, then meet me at the ship" and "when
+  you're done, follow me" work too. Bots take the most valuable loot they see first, not
+  the nearest, and with full hands swap the cheapest piece for something much better. "Only the good stuff" goes by the moon,
+  or by your number: "nothing under sixty". "Everyone" and "everybody" are the same word everywhere now. Everyone has to
+  update: older versions don't take each other's orders with this one.
+- **1.1.2**: bots get out of an earth leviathan's way also when they were running from something already, and know better how
+  far it reaches. Told to get something before the ship is down, a bot says "As soon as we've landed." and does it then.
+  Before, it gave up at once.
+- **1.1.1**: fewer orders get lost. Bots react at once: the game needed half a second to work out a sentence, and several
+  for two orders in one. More words that the speech recognition gets wrong are understood all the same, and its next best
+  guesses count too. A bot that isn't sure asks "You mean ...?" instead of doing what comes closest. After a question you have
+  12 seconds for what comes next without saying the name again. "Land the ship" needs no name when no other player is near.
+  A tip says why a bot doesn't answer: "Pickles is too far away". At the Company the Dispatcher sells too.
+- **1.1.0**: bots see landmines, turrets and spike traps by themselves. They walk around them, wait for the right moment,
+  and tell the player next to them. They also call out monsters behind your back, stand still while a nutcracker looks
+  around, get out of an earth leviathan's way, and don't walk straight back to what they just ran from. The Dispatcher
+  switches off a turret that shoots at you. "Run, there's a bracken" now means run. "Follow me" counts for a bot on a
+  ladder, and Biscuit stays with you when Pickles is told to go with Biscuit. Bots that are aboard stand still at
+  take-off: before, one walked out of the open door now and then. A friend who joins when a bot is at the terminal
+  already has a Dispatcher on the first day too. What bots do about traps, and what they tell you by themselves, can be
+  switched off.
+- **1.0.2**: "everyone" works as well as "everybody", also in the middle of a sentence ("I need everyone to follow me"),
+  and "everyone else" leaves out the bot you just told something. Questions to everyone ("are you guys inside?") get an
+  answer instead of sending everybody in. Bots use their flashlight and walkie-talkie during a job, and do what you say in
+  orbit after a late day. The mouse pointer no longer stays on the screen after you quit to the menu and load a game again.
 - **1.0.1**: talk in your own words, "don't ...", "everyone except ...", bots that lie low near eyeless dogs, orders after
   5 PM, a crew manual in the ship, a new cheat sheet, and fixes for the terminal, the teleporter and walkie-talkies. The
   full list is in the zip's changelog. Everyone has to update.
