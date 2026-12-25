@@ -9,7 +9,7 @@ Out loud, or typed in the chat. You don't have to learn anything by heart. Every
 
 ## Your first day
 
-**In orbit.** Open a lobby and wait a moment. Bots join by themselves and take the free places. When you play alone, you get Biscuit, Maverick and Pickles. On the desk in the ship lie two clipboards. The crew manual is the one to look things up in while you play.
+**In orbit.** Open a lobby and wait a moment. Bots join by themselves and take the free places. When you play alone, you get Biscuit, Maverick and Pickles. Other names: Esc, Bot names. On the desk in the ship lie two clipboards. The crew manual is the one to look things up in while you play.
 
 | Say | What happens |
 |---|---|
@@ -85,6 +85,23 @@ Out loud, or typed in the chat. You don't have to learn anything by heart. Every
 | Not this | **Biscuit, don't follow me** | "Don't" works with every order. |
 | Changed your mind? | **Biscuit, go to the ship, no wait, the main entrance** | The last thing you said counts. |
 
+## Just talk to them
+
+Say something that is no order, and it answers. It goes on with what it was doing. Say its name, or look at it while you speak.
+
+- **Hi, Biscuit**
+- **Biscuit, how are you?**
+- **What's up, Biscuit?**
+- **Biscuit, tell me a joke**
+- **Good job, Biscuit**
+- **Biscuit, dance**
+- **Biscuit, where are you from?**
+- **Biscuit, do you believe in ghosts?**
+- **Biscuit, we did it!**
+- **Do you like me?**
+
+Your friends can give the bots their own voices: the README in BepInEx/config/CrewComms/Voices says how.
+
 ## Did it hear you?
 
 Bots answer out loud, and in the chat with the exact words.
@@ -99,18 +116,19 @@ Bots answer out loud, and in the chat with the exact words.
 | **As soon as we've landed.** | You told it to get something, and the ship isn't down yet. Bots can't walk before that. | Nothing. It does it by itself. |
 | **That's all the loot I can find. Coming back to you.** | It has looked everywhere it can get to. | Nothing. It stays with you now. |
 | **Mine, 6 metres, to your left.** | It saw something dangerous, and tells you without being asked. This one is only in the chat. | Look there, and walk around it. |
-| **Biscuit is too far away** | It can't hear you. This one is a tip on your screen. | Go closer, or use walkie-talkies. |
+| **Biscuit is too far away** | It can't hear you. This one is a tip on your screen. | Go closer, or talk into your walkie-talkie. |
 | **Biscuit stays at the terminal** | You told everyone, and the Dispatcher keeps its place. A tip on your screen, only the first time. | Say its name if you mean it too. |
 | Nothing at all | Nobody knew you meant them, or the microphone didn't get it. | See "Nobody listens?". |
 
 ## Nobody listens?
 
-- **Did you say who you mean?** Say a name or "everyone", or look at a bot. They are called Biscuit, Maverick, Pickles, Diesel, Waffles, Rocket, Domino and Bandit, and only some of them are in your crew. "Everyone, sound off" tells you who.
-- **Is it near enough?** They hear you up to 40 metres away. With one of you inside and the other outside, or farther away, you both need a walkie-talkie, and yours has to be switched on.
+- **Did you say who you mean?** Say a name or "everyone", or look at a bot. They are called Biscuit, Maverick, Pickles, Diesel, Waffles, Rocket, Domino and Bandit, unless the host renamed them (Esc, Bot names), and only some of them are in your crew. "Everyone, sound off" tells you who.
+- **Is it near enough?** They hear you up to 40 metres away. Farther, or with one of you inside and the other outside: switch your walkie-talkie on, hold it in your hand and keep the left mouse button pressed while you talk. The bot needs one too.
 - **Is it the microphone?** Type the same words in the chat. If that works, pick the right microphone in the game's settings. The mod's setting ShowHeardText shows in the chat what it heard.
 - **There are no bots?** Everyone in the lobby needs LethalBots and Crew Comms, in the same versions. Bots only take free places, and they join while the ship is in orbit.
 - **A friend wants to join?** Your friend just joins while the ship is in orbit, and a bot makes room. If the game says "Bot was connecting", try again after a few seconds.
-- **A bot is at the terminal, and you need it?** "Dispatcher, get off the terminal." Then take it within 5 seconds, or it sits down again.
+- **A bot is at the terminal, and you need it?** "Dispatcher, get off the terminal." It stays off while somebody is aboard.
+- **The cruiser is stuck?** Say "Biscuit, get out", push it free like without bots, and say "drive" again. It parks where the ground ends for a car. On some moons that's a walk from the door.
 - **Prefer keys?** Look at a bot: E makes it follow you or go exploring, G makes it drop what it holds, X puts your suit on it.
 
 ## Two monsters to know
@@ -124,7 +142,7 @@ Bots answer out loud, and in the chat with the exact words.
 3. You: **I'm watching**. Look at the coil-head again, and say it. Biscuit walks past you. It can't watch while it walks, so keep looking.
 4. Biscuit: **I'm watching**. Now it's your turn to walk. Go on like this until everyone is out.
 
-## All 140 orders
+## All 148 orders
 
 Put a name in front of each one. The first ones of each group are the ones to start with.
 
@@ -141,8 +159,8 @@ Put a name in front of each one. The first ones of each group are the ones to st
 | Give me space | Follows about 6 metres behind. |
 | You first | Walks in front of you. |
 | Go with Pickles | Follows that bot. Works with a player's name too. |
-| Hurry up | Sprints when it can, until "normal speed". |
-| Slow down | Walks only, until "normal speed". |
+| Hurry up | Sprints when it can, until "normal speed". Whoever drives goes faster. |
+| Slow down | Walks only, until "normal speed". Whoever drives goes slower. |
 | Turn around | Turns and says what it sees. |
 | Look at that | Looks where you're looking and says what it sees. |
 | Go upstairs | One floor up. In a mineshaft: the elevator. |
@@ -184,7 +202,7 @@ Put a name in front of each one. The first ones of each group are the ones to st
 | Get the delivery | Waits for the dropship, opens it, brings everything in. |
 | Get the apparatus | Asks for a yes first. Taking it cuts the power. |
 | Bring back the body | Carries the nearest body to the ship. |
-| Sell the scrap | At the Company. |
+| Sell the scrap | At the Company. No name needed there when no other player is near. |
 
 ### Tools and doors
 
@@ -242,7 +260,7 @@ These count until you lift them, or until the ship takes off.
 | **Hide** | Out of sight, crouched, light off. Near an eyeless dog it lies low instead: no noise, no steps. |
 | **Freeze** | No movement at all. Not even looking around. |
 | **Be quiet** | Chat text only. No voice, no walkie, until "you can talk". |
-| **All clear** | Back to normal. Ends hide, freeze, crouch, quiet, hurry and slow. |
+| **All clear** | Back to normal. Ends hide, freeze, crouch, quiet, hurry and slow. "Go anyway" takes a leading bot past a monster. |
 | You can talk | Voice back on. |
 | Get down | Crouches until "stand up". |
 | Stand up | Stands. |
@@ -283,6 +301,20 @@ See the pictures.
 | **I'm watching** | Frees the bot, if it's true. No name needed. |
 | **Are you watching?** | Whoever is staring says their name. Otherwise "Nobody's watching!" No name needed. |
 
+### The cruiser
+
+A bot at the wheel. It drives as near as the ground allows.
+
+| Say | What happens |
+|---|---|
+| **Drive to main** | Gets in and drives there. "Drive me to main" waits until you sit in it. Without a place it asks where to. Works for the fire exit and the ship too, and at the ship the magnet takes the cruiser. |
+| **Bring me the cruiser** | Drives to you, as near as the ground allows. |
+| **Put it in park** | Stops, and stays at the wheel. |
+| Drive over there | Where you're looking. |
+| Get in the cruiser | Rides along when you get in. |
+| Get out of the cruiser | Gets out, and leaves the wheel to you. |
+| Honk the horn | Dogs hear it too. |
+
 ### Dispatcher
 
 Said to the one at the terminal: "Dispatcher, ..."
@@ -304,7 +336,7 @@ Said to the one at the terminal: "Dispatcher, ..."
 | Call everyone back | All bots to the ship. |
 | What's near Pickles? | The same, for that bot or player. |
 | Teleport Pickles | Needs a teleporter. |
-| Get off the terminal | Lets you use it. When you leave it, or don't take it within 5 seconds, it sits down again. |
+| Get off the terminal | It gets up and stays up while somebody is aboard. "Man the terminal" sends it back. |
 | Close the ship doors | Or open them. |
 | Ship lights off | Or on. |
 | Ping the booster | The nearest radar booster to you. |
@@ -319,9 +351,10 @@ Said to the one at the terminal: "Dispatcher, ..."
 | **Pickles?** | Answers, then listens for 6 seconds. Your next order needs no name. |
 | **Where are you?** | Floor and distance. "Biscuit here. One floor below you, 30 metres from main, with Diesel." |
 | **What do you see?** | Monsters, scrap, doors. Only what it can see from where it stands. |
-| **Are you hurt?** | Health. Says fine, hurt, or badly hurt, with the number in chat. |
+| **Are you hurt?** | Health. Says fine, hurt, or badly hurt, with the number in chat. "How are you" and the like, said by itself, is small talk (`SMALLTALK.md`). |
 | **Everyone, sound off** | Name, place, health. One after another. No name needed. |
 | Where's Pickles? | Ask one, or just ask. Then the bot itself answers if it can hear you, otherwise the Dispatcher. |
+| Where's the zap gun? | Who has it, else where the nearest one lies. "Pickles has it.", "On the ship.", "By main, 20 metres to your left.", "Haven't seen one." |
 | Who's with you? | Names every player and bot within 10 metres of it. |
 | What are you doing? | Current job. Also any standing rules, such as "staying quiet". |
 | What are you carrying? | Items and value. |
@@ -334,4 +367,4 @@ Said to the one at the terminal: "Dispatcher, ..."
 |---|---|
 | **Never mind** | Drops the order. Also frees a bot that is watching a coil-head. |
 | **You too** | Does what you just told another bot. Within 30 seconds. |
-| Good job | A short reply. |
+| Good job | A short reply. Said by itself it's small talk (`SMALLTALK.md`). |

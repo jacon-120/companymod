@@ -85,11 +85,12 @@ bot's name and what you want, out loud or in chat, in your own words: "Biscuit, 
 that off at the ship", "everyone except Pickles, wait here", "don't go in there", "kill that", "watch that coil-head".
 About 140 orders. A bot left at the ship's terminal becomes a Dispatcher who warns you about monsters over the walkie.
 Bots see mines, turrets and monsters by themselves, keep out of their way and tell you ("Mine, 6 metres, to your left.").
-They go on by themselves when a job is done, and take the valuable loot first. They answer in chat and with LethalBots'
-own voice lines.
+They go on by themselves when a job is done, and take the valuable loot first. One can drive the Company Cruiser: "Biscuit,
+drive me to the main entrance". They answer in chat and with LethalBots' own voice lines, also when you just talk to them ("how
+are you?", "tell me a joke"), and your friends can record voices for them. Name them what you like: **Esc, "Bot names"**.
 
-**[Download CrewComms 1.2.0](https://github.com/jacon-120/companymod/raw/main/mods/CompanyMods-CrewComms-1.2.0.zip)**
-(3.3 MB). Everyone in the lobby needs the same version: 1.2.0 doesn't work together with older ones.
+**[Download CrewComms 1.3.0](https://github.com/jacon-120/companymod/raw/main/mods/CompanyMods-CrewComms-1.3.0.zip)**
+(4.4 MB). Everyone in the lobby needs the same version: 1.3.0 doesn't work together with older ones.
 
 **Never played with bots?** Start with the **[cheat sheet](CrewComms-cheat-sheet.md)**: a first day to play along with, what
 the bots' answers mean, what to try when nobody listens, and every order. In the game, a crew manual lies on the desk in
@@ -101,12 +102,12 @@ the ship, next to the game's own clipboard.
 2. From the **Online** tab, install **LethalBots** by TRizzle (13.1.1). It brings everything else CrewComms needs:
    SpeechRecognitionAPI, CSync, InputUtils, LethalLib, BepInExPack and its NavMesh mods.
 3. Download the CrewComms zip above and don't unzip it.
-4. **Settings > Import local mod**: choose `CompanyMods-CrewComms-1.2.0.zip`.
+4. **Settings > Import local mod**: choose `CompanyMods-CrewComms-1.3.0.zip`.
 5. Click **Start modded**. In a game with bots, say "Biscuit?" into your microphone (it must be on in the game's
    settings). A bot answers in chat.
 
-**Coming from an older version?** Do steps 3 to 5 in the profile you have. Afterwards the mod list should show 1.2.0. Your
-settings stay. Everyone you play with has to do the same.
+**Coming from an older version?** Do steps 3 to 5 in the profile you have. Afterwards the mod list should show 1.3.0. Your
+settings stay, and so do names that you gave your bots. Everyone you play with has to do the same.
 
 Don't also install LethalBotsCommands or LC_VEGA: they listen for voice commands too. Speech recognition runs offline,
 on your own PC. The cheat sheet is also in the mod's folder, as a page with a search box: `cheatsheet.html` (r2modman:
@@ -121,8 +122,9 @@ CrewComms was tested the same way with three bots: every order was given in the 
 checked, and every phrase on its cheat sheet and in its manual was checked too. For 1.1.0, two bots looked for loot among
 28 mines, 8 turrets and 6 spike traps, twice on the same course: with LethalBots alone they would have died 23 times in
 two and a half minutes (10 to 22 times in the three rounds before); with CrewComms they weren't hit once. One person has
-played 1.0.0, 1.0.1 and 1.1.0 with a real voice. 1.1.1, 1.1.2 and 1.2.0 were made from what went wrong in the last of those
-games. So far only the test has played them, and the test's voices come from a computer.
+played the versions up to 1.2.0 with a real voice, and 1.3.0 was made from what went wrong in those games. So far only the
+test has played 1.3.0, and the test's voices come from a computer. In the game a bot drove the cruiser on Rend, Dine and the
+Company's moon, where it got where it should, and on March, where a ditch beside the ship mostly stops it.
 
 ## The updated mods
 
@@ -138,6 +140,13 @@ with those series.
 
 **CrewComms**
 
+- **1.3.0**: a bot drives the Company Cruiser, to the main entrance, the fire exit, the ship or to you. On many moons the
+  ground for a car ends before the door; then it says how far it is on foot. Bots answer small talk, 45 kinds of it, without
+  stopping what they do. Your friends can voice them: a folder for each bot, one recording for each line. The bots' names are in
+  the pause menu (Esc, "Bot names"), with how well each can be heard, and a misheard name is put right whatever it is. From
+  more than 40 metres away a bot hears you only while you talk into your walkie-talkie; one that is switched on in your pocket
+  is not enough any more. Fewer orders get lost, and talk sets off less. "Get off the terminal" holds while somebody is
+  aboard. Everyone has to update: this version and older ones don't take each other's orders.
 - **1.2.0**: bots go on by themselves when a job is done. Told "haul loot" or "go explore", they bring load after load until
   nothing is left, and no longer stay on the ship in between. "Meet me at the main entrance" means that the bot waits there and
   goes in with you. After an errand it goes back to its job, or to you. "Haul loot, then meet me at the ship" and "when
